@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A clean daily task planner interface.">
+  <title>My Daily Tasks | Todo Application</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="My Daily Tasks home"><span class="brand-mark">✓</span> My Daily Tasks</a>
+      <span class="header-note">A little progress every day.</span>
+    </div>
+  </header>
+
+  <main class="page-shell" id="home">
+    <section class="intro" aria-labelledby="page-title">
+      <div><p class="eyebrow">YOUR PERSONAL PLANNER</p><h1 id="page-title">Make today count.</h1>
+      <p class="intro-copy">Keep your priorities clear and your day moving forward.</p></div>
+      <div class="date-card"><span class="date-icon">▦</span><span><strong>DAILY OVERVIEW</strong><small>Plan · Focus · Complete</small></span></div>
+    </section>
+
+    <section class="task-panel" aria-labelledby="add-heading">
+      <div class="section-heading"><div><p class="eyebrow">GET STARTED</p><h2 id="add-heading">Add a new task</h2></div><span class="step-label">01 / PLAN</span></div>
+      <form class="task-form">
+        <div class="field task-field"><label for="task-title">Task title</label><input id="task-title" type="text" placeholder="What needs to get done?" required></div>
+        <div class="field"><label for="due-date">Due date</label><input id="due-date" type="date"></div>
+        <div class="field"><label for="priority">Priority</label><select id="priority"><option>Low</option><option selected>Medium</option><option>High</option></select></div>
+        <button class="add-button" type="button">＋ Add Task</button>
+      </form>
+      <p class="static-note">This is a static layout. Form controls and task buttons are for display only.</p>
+    </section>
+
+    <section class="tasks-section" aria-labelledby="tasks-heading">
+      <div class="tasks-top"><div><p class="eyebrow">STAY ON TRACK</p><h2 id="tasks-heading">Your task list</h2></div><span class="task-count">05 TASKS</span></div>
+      <nav class="filters" aria-label="Task filters"><button class="filter active" type="button">All <span>5</span></button><button class="filter" type="button">Active <span>3</span></button><button class="filter" type="button">Completed <span>2</span></button></nav>
+      <ul class="task-list">
+        <li class="task-item"><input type="checkbox" aria-label="Complete review JavaScript fundamentals" checked><div class="task-info"><strong class="completed">Review JavaScript fundamentals</strong><span class="task-meta">Due: 28 Dec 2026</span></div><span class="priority high">High</span><div class="task-actions"><button type="button" class="edit">Edit</button><button type="button" class="delete">Delete</button></div></li>
+        <li class="task-item"><input type="checkbox" aria-label="Complete build the Todo page"><div class="task-info"><strong>Build the Todo page</strong><span class="task-meta">Due: 30 Dec 2026</span></div><span class="priority high">High</span><div class="task-actions"><button type="button" class="edit">Edit</button><button type="button" class="delete">Delete</button></div></li>
+        <li class="task-item"><input type="checkbox" aria-label="Complete practice CSS Flexbox"><div class="task-info"><strong>Practice CSS Flexbox</strong><span class="task-meta">Due: 31 Dec 2026</span></div><span class="priority medium">Medium</span><div class="task-actions"><button type="button" class="edit">Edit</button><button type="button" class="delete">Delete</button></div></li>
+        <li class="task-item"><input type="checkbox" aria-label="Complete organize project files" checked><div class="task-info"><strong class="completed">Organize project files</strong><span class="task-meta">Due: 01 Jan 2027</span></div><span class="priority low">Low</span><div class="task-actions"><button type="button" class="edit">Edit</button><button type="button" class="delete">Delete</button></div></li>
+        <li class="task-item"><input type="checkbox" aria-label="Complete write project README"><div class="task-info"><strong>Write project README</strong><span class="task-meta">Due: 02 Jan 2027</span></div><span class="priority medium">Medium</span><div class="task-actions"><button type="button" class="edit">Edit</button><button type="button" class="delete">Delete</button></div></li>
+      </ul>
+    </section>
+    <footer class="site-footer"><span>© 2026 My Daily Tasks</span><span>Small steps. Consistent progress.</span></footer>
+  </main>
+</body>
+</html>
